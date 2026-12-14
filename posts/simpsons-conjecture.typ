@@ -5,13 +5,13 @@ author: Youwen Wu
 description: A landmark result in higher category theory
 ---
 
-A few days ago we resolved [Simpson's
-conjecture](https://ncatlab.org/nlab/show/Simpson's+conjecture), an [open
-problem in category
-theory](https://ncatlab.org/nlab/show/open+problems+in+category+theory), posed
-in 1998. This is a landmark problem in higher category theory. The result was
-obtained over ~20 hours with around 3.5 billion GPT-6.3 Astra tokens (roughly
-US\$100,000 in API pricing).
+A few days ago we resolved
+#link("https://ncatlab.org/nlab/show/Simpson's+conjecture")[Simpson's
+  conjecture], an
+#link("https://ncatlab.org/nlab/show/open+problems+in+category+theory")[open
+  problem in category theory], posed in 1998. This is a landmark problem in
+higher category theory. The result was obtained over ~20 hours with around 3.5
+billion GPT-6.3 Astra tokens (roughly US\$100,000 in API pricing).
 
 We settle the conjecture unconditionally for all finite n and also two infinite
 dimensional constructions. For n-categories, the case of $n = 1, 2$ is known in
