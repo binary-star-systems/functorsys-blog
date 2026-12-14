@@ -14,7 +14,7 @@ A few days ago we resolved
   conjecture], an
 #link("https://ncatlab.org/nlab/show/open+problems+in+category+theory")[open
   problem in category theory], posed in 1998. This is a landmark problem in
-higher category theory. The result was obtained over ~20 hours with around 3.5
+higher category theory. The result was obtained over \~20 hours with around 3.5
 billion GPT-6.3 Astra tokens (roughly US\$100,000 in API pricing).
 
 We settle the conjecture unconditionally for all finite $n$ and also two infinite
