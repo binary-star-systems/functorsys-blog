@@ -5,6 +5,10 @@ author: Youwen Wu
 description: A landmark result in higher category theory
 ---
 
+#import "@preview/html-shim:0.1.0": *
+
+#show: html-shim
+
 A few days ago we resolved
 #link("https://ncatlab.org/nlab/show/Simpson's+conjecture")[Simpson's
   conjecture], an
