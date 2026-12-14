@@ -18,7 +18,7 @@ higher category theory. The result was obtained over \~20 hours with around 3.5
 billion GPT-6.3 Astra tokens (roughly US\$100,000 in API pricing).
 
 We settle the conjecture unconditionally for all finite $n$ and also two infinite
-dimensional constructions. For n-categories, the case of $n = 1, 2$ is known in
+dimensional constructions. For $n$-categories, the case of $n = 1, 2$ is known in
 the positive. We obtain a novel, positive result for $n = 3, 4$. We give a
 counterexample to the conjecture for all $n >= 5$ as well as in the infinite
 dimensional cases.
